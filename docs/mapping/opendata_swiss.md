@@ -30,7 +30,7 @@ static GeoJSON. Each feature describes exactly one parking site (car or bike par
 | properties.publicAccess                      | boolean                                                                 | 1           |                           | Only parking facilities with `publicAccess: true` are integrated           |
 | properties.poiLevel                          | integer                                                                 | 1           | type                      | Hierarchy level e.g. `-1` = `type: UNDERGROUND`           |
 | properties.temporaryInformationForCustomers  | [temporaryInformationForCustomers](#TemporaryInformationForCustomers)   | ?           | description               | See [temporaryInformationForCustomers](#TemporaryInformationForCustomers)                  |
-| properties.callToAction                      | [callToAction](#CallToAction)                                           | ?           | public_url                | Deep links into SBB apps or external apps. See [callToAction](#CallToAction)          |
+| properties.callToAction                      | [callToAction](#CallToAction)                                           | ?           |                           | Deep links into SBB apps or external apps. See [callToAction](#CallToAction)          |
 | properties.currentEstimatedOccupancy         | decimal                                                                 | ?           | has_realtime_data, realtime_free_capacity  | If not `null` or not `""`, then `has_realtime_data: true`. See [RealtimeParkingSites](#RealtimeParkingSites)  |
 | properties.currentEstimatedOccupancyLevel         | [currentEstimatedOccupancyLevel](#CurrentEstimatedOccupancyLevel)                                                                 | ?           |          |   |
 
@@ -172,8 +172,8 @@ are present and both times are `00:00:00`, the result is `24/7`.
 
 | Field              | Type   | Cardinality | Mapping    | Comment |
 |--------------------|--------|-------------|------------|---------|
-| sbbMobile.de       | string | ?           | public_url |         |
-| externalMobile.de  | string | ?           | public_url |         |
+| sbbMobile.de       | string | ?           |            |         |
+| externalMobile.de  | string | ?           |            |         |
 
 
 ### RealtimeParkingSites
